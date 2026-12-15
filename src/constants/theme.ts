@@ -26,27 +26,34 @@ export const Colors = {
 
 export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
 
+export const FontFamily = {
+  regular: 'Montserrat_400Regular',
+  medium: 'Montserrat_500Medium',
+  semibold: 'Montserrat_600SemiBold',
+  bold: 'Montserrat_700Bold',
+} as const;
+
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
+    /** Montserrat loaded via expo-font */
+    sans: FontFamily.regular,
     /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
     /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
+    rounded: FontFamily.regular,
     /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
-    sans: 'normal',
+    sans: FontFamily.regular,
     serif: 'serif',
-    rounded: 'normal',
+    rounded: FontFamily.regular,
     mono: 'monospace',
   },
   web: {
-    sans: 'var(--font-display)',
+    sans: `'Montserrat_400Regular', var(--font-display)`,
     serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
+    rounded: `'Montserrat_400Regular', var(--font-rounded)`,
     mono: 'var(--font-mono)',
   },
 });

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "en1-choupal-marracuene",
+    "nome": "Choupal → Marracuene (EN1)",
+    "distancia_m": 29473,
+    "duracao_s": 1682,
+    "bbox": [
+      32.555421,
+      -25.929047,
+      32.675192,
+      -25.7365
+    ]
+  },
+  {
+    "id": "en1-junta-zimpeto",
+    "nome": "Junta → Terminal do Zimpeto (EN1)",
+    "distancia_m": 12369,
+    "duracao_s": 638,
+    "bbox": [
+      32.550198,
+      -25.934817,
+      32.5684,
+      -25.851599
+    ]
+  }
+]
